@@ -1,5 +1,9 @@
 이젠 기다리지 말고 예약하자!   
-![공부](https://cdn.pixabay.com/photo/2014/05/03/00/46/notebook-336634_1280.jpg)   
-공부하기 바쁜 일상 속, 더 이상 헛걸음하지 마세요.
-어디서든 스터디 카페 예약하기 **Book Anywhere**
+   
+공부하기 바쁜 일상 속, 더 이상 헛걸음하지 마세요.   
+어디서든 스터디 카페 예약하기 - **Book Anywhere**
 
+### 목차
+0. [Home](https://github.com/SoeunShin/oss_team/wiki)   
+1. 서비스
+    * [서비스 상세](https://github.com/SoeunShin/oss_team/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%83%81%EC%84%B8)
