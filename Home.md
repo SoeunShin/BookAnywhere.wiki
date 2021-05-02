@@ -3,7 +3,7 @@
 공부하기 바쁜 일상 속, 더 이상 헛걸음하지 마세요.   
 어디서든 스터디 카페 예약하기 - **Book Anywhere**
 
-### 목차
+## 목차
 0. [Home](https://github.com/SoeunShin/oss_team/wiki)   
 1. 서비스
     * [서비스 상세](https://github.com/SoeunShin/oss_team/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%83%81%EC%84%B8)
@@ -11,3 +11,6 @@
     * [Program flow](https://github.com/SoeunShin/oss_team/wiki/Program-flow)
 
 
+## Members
+* 김가영(greenyeast)
+* 신소은(SoeunShin)
