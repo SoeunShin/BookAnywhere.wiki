@@ -1,7 +1,7 @@
 이젠 기다리지 말고 예약하자!   
    
 공부하기 바쁜 일상 속, 더 이상 헛걸음하지 마세요.   
-어디서든 스터디 카페 예약하기 - **Book Anywhere**
+어디서든 스터디 카페 자리 예약하기 - **Book Anywhere**
 
 ## 목차
 0. [Home](https://github.com/SoeunShin/oss_team/wiki)   
