@@ -13,7 +13,7 @@
     * [개발 일지](https://github.com/SoeunShin/BookAnywhere/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
 4. 기능
     * [구현함수 설명](https://github.com/SoeunShin/BookAnywhere/wiki/%EA%B5%AC%ED%98%84%ED%95%A8%EC%88%98-%EC%84%A4%EB%AA%85)
-    * [프로그램 실행 설명 with screenshots](https://github.com/SoeunShin/BookAnywhere.wiki.git)
+    * [프로그램 실행 설명 with screenshots](https://github.com/SoeunShin/BookAnywhere/wiki/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%8B%A4%ED%96%89-%EC%83%81%EC%84%B8)
  
 
 
