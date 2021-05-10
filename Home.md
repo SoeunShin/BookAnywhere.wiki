@@ -11,6 +11,9 @@
     * [Program flow](https://github.com/SoeunShin/oss_team/wiki/Program-flow)
 3. 개발
     * [개발 일지](https://github.com/SoeunShin/BookAnywhere/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
+4. 함수 기능 설명
+    * 페이지 추가후 링크 
+ 
 
 
 ## Members
