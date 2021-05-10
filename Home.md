@@ -12,7 +12,7 @@
 3. 개발
     * [개발 일지](https://github.com/SoeunShin/BookAnywhere/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
 4. 기능
-    * 구현함수 설명
+    * [구현함수 설명](https://github.com/SoeunShin/BookAnywhere/wiki/%EA%B5%AC%ED%98%84%ED%95%A8%EC%88%98-%EC%84%A4%EB%AA%85)
     * 프로그램 실행
  
 
