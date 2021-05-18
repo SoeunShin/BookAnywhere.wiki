@@ -7,7 +7,7 @@
 0. [Home](https://github.com/SoeunShin/oss_team/wiki)   
 1. 서비스
     * [서비스 상세](https://github.com/SoeunShin/oss_team/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%83%81%EC%84%B8)
-    * [개발 모티브]
+    * [개발 모티브](https://github.com/SoeunShin/BookAnywhere/wiki/%EA%B0%9C%EB%B0%9C-%EB%AA%A8%ED%8B%B0%EB%B8%8C)
 2. Program flow  
     * [Program flow](https://github.com/SoeunShin/oss_team/wiki/Program-flow)
 3. 개발
