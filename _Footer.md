@@ -1,1 +1,0 @@
-  ![menu7](https://raw.githubusercontent.com/SoeunShin/BookAnywhere/main/screenshots/menu7.png)
